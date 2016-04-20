@@ -3,7 +3,8 @@
 ## 5.2
 
 * Java 8 required for runtime
-* JPA support defined directly by hibernate-core
+* JPA support defined directly by hibernate-core - Session extends EntityManager, SessionFactory exyends EntityManagerFactory, etc.
+* Gail's OperationalContext
 * @Deprecated + @Incubating in preparation for 6.0
 
 ## 6.0
