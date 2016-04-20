@@ -1,3 +1,8 @@
+## Further Information
+
+* See the [Road Map](https://github.com/hibernate/hibernate-orm/wiki/Roadmap)
+* todo ...
+
 ## Contributing
 
 For developers interested in contributing to the Hibernate O/RM project and may be new to the Hibernate codebase, Git and/or GitHub be sure to read the CONTRIBUTING.md file in the project root.
