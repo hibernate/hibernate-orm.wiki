@@ -1,0 +1,1 @@
+Consolidated list for Hibernate ORM Migration Guides.
