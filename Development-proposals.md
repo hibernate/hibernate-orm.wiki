@@ -5,8 +5,7 @@ Taking a page from the Gradle development team, I want to take a look at moving 
 ## Incubating
 
 Proposals which are still in the discussion/design phase.
-
-* Merge Session/EntityManager
+- [Type redesign](6.0---Type-redesign)
 * [SQL generation](Proposal---SQL-generation)
 
 
@@ -25,6 +24,7 @@ Proposals which have fully incubated (or at least incubated enough to start proo
 Past proposals which are fully developed.
 
 * [OSGi Support](Proposal--OSGi)
+* Merge Session/EntityManager (5.2)
 
 ## Misc
 
