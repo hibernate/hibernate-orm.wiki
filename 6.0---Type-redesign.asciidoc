@@ -251,9 +251,8 @@ To do
 
 `org.hibernate.type.spi.TypeConfiguration` is intended to model a Type "configuration set" in that it is the central point of building, storing and accessing Type information.  Additionally it offers a convenient "isolated scoping" of the Type instances which allows us to easily incorporate `Mapping` and `SessionFactory` access to the Types that need them.
 
-In terms of access to the SessionFactory/Mapping
 [NOTE]
-. History
+.A Bit of History
 ====
 Many methods on the legacy Type contract accept `Session` and/or `SessionFactory` and/or `Mapping`.  Even worse, these methods grew organically initially not accepting either and then eventually being overloaded to account for:
 
