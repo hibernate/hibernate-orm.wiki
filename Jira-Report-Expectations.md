@@ -6,11 +6,11 @@ The expectations vary based on the issue type to a large degree...
 
 # Bug reports
 
-In general we expect that bug reports are accompanied by an attached test reproducing the reported bug.  We prefer tests follow the [SSCCE](http://sscce.org/) guidelines.  If a bug report does not have an attached test, expect the report to be moved into the "Awaiting Test Case" status.  That is in indication to the community and to the developers that this bug report does not have an associated test.  
+In general we expect that bug reports are accompanied by an attached test reproducing the reported bug.  If a bug report does not have an attached test, expect the report to be moved into the "Awaiting Test Case" status.  That is in indication to the community and to the developers that this bug report does not have an associated test.  See the [Test Case Guide](https://github.com/hibernate/hibernate-orm/wiki/Test-Case-Guide) for details.
 
 We also expect that incoming bug reports are verified against the most recent major version (for the reasons outlined in the "Huge Project, Small Team" wiki).  If not, the report may either be rejected or the reporter asked to verify it using the most recent version.
 
-Missing a test, a non-SSCCE test, not verified against the current major version all deduct from the likelihood that the report is handled quickly.  You can also add to this likelihood.  Doing a lot of code digging or even submitting a pull request increase this likelihood.
+Missing a test, a poorly-written test, not verified against the current major version all deduct from the likelihood that the report is handled quickly.  You can also add to this likelihood.  Doing a lot of code digging or even submitting a pull request increase this likelihood.
 
 Aside from cases where we are waiting on a test case or waiting on user feedback of some sort, ideally every incoming bug report is either scheduled or rejected in short order.  In fact this is the purpose of a "triage" meeting that the ORM developer do (roughly) once a week. 
 
