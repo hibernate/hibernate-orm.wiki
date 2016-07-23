@@ -10,7 +10,10 @@
 
 ## 6.0
 
- SQM,
+Integrate SQM + related work
+
+* https://github.com/hibernate/hibernate-orm/wiki/6.0---Type-redesign
+* https://github.com/hibernate/hibernate-orm/wiki/6.0-persister-redesign
 
 ## 7.0
 
