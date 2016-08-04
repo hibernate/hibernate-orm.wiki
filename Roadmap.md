@@ -7,17 +7,10 @@ An aggregation to individual wikis for each major release (5.2, 6.0, etc) - dist
 * Feature Versions (a group of changes that support one "feature" - generally would lead to a planned major release, often in conjunction with other active "Feature Versions" plans)
     * atm - none
 * Released versions
-    * [5.2](https://github.com/hibernate/hibernate-orm/wiki/Roadmap5.2) ([Release Notes](https://github.com/hibernate/hibernate-orm/wiki/v5.2))
+    * [5.2](https://github.com/hibernate/hibernate-orm/wiki/Roadmap5.2) ([Release Notes](https://github.com/hibernate/hibernate-orm/wiki/ReleaseNotes5.2))
 
 
 
-## 5.2
-
-* Java 8 required for runtime
-* JPA support defined directly by hibernate-core - Session extends EntityManager, SessionFactory exyends EntityManagerFactory, etc.
-* Gail's OperationalContext
-* ProcedureCall support for calling functions (?)
-* @Deprecated + @Incubating in preparation for 6.0
 
 ## 6.0
 
