@@ -1,6 +1,8 @@
-# Road Map 5.2 - plans for Hibernate ORM 5.2
+# 5.2 Road Map - plans for Hibernate ORM 5.2
 
-5.2 has been [released](https://github.com/hibernate/hibernate-orm/wiki/v5.2)
+[Main Road Map page](https://github.com/hibernate/hibernate-orm/wiki/Roadmap)
+
+_5.2 has been [released](https://github.com/hibernate/hibernate-orm/wiki/v5.2)_
 
 Original road map items:
 - Java 8 required for runtime
