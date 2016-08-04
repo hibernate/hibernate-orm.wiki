@@ -1,4 +1,4 @@
-# Road Map for 5.2
+# Road Map 5.2 - plans for Hibernate ORM 5.2
 
 - Java 8 required for runtime
 * JPA support defined directly by hibernate-core - Session extends EntityManager, SessionFactory extends EntityManagerFactory, etc.
