@@ -223,6 +223,11 @@ interface BasicType<T>
 
 Notice that this design assumes a single column.  That is a change from legacy BasicType which allowed multiple columns.
 
+[NOTE]
+.Quick note about legacy BasicType#getRegistrationKeys
+====
+The keys returned for `BasicType#getRegistrationKeys` really are meant for start up mapping for implicit resolution of BasicTypes.  Same thing for `@TypeDef`.  Regardless of where the `BasicType` and its registration keys come from, the keys are only needed during bootstrap.  For this reason we will be removing the `BasicType#getRegistrationKeys` method and isolating that to some bootstrap cross-reference.
+====
 
 ## CompositeType
 
