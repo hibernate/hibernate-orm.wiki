@@ -237,8 +237,8 @@ The second form would accept the planned `org.hibernate.type.spi.basic.BasicType
 We also need to figure out how to best handle the legacy BasicType specializations:
 
 * `DiscriminatorType` - extends `IdentifierType` and `LiteralType`
-* `IdentifierType` - defines `#stringToObject` used to read values of this type from mapping sources.  Can this be fulfilled by `Type.getJavaTypeDescriptor().fromString`?
-* `LiteralType` - defines `#objectToSQLString` used to render the value as a String "suitable for embedding in an SQL statement as a literal".  Can this be fulfilled by `Type.getJavaTypeDescriptor().toString`
+* `IdentifierType` - defines `#stringToObject` used to read values of this type from mapping sources.  Can this be fulfilled by `Type#getJavaTypeDescriptor` -> `#fromString`?
+* `LiteralType` - defines `#objectToSQLString` used to render the value as a String "suitable for embedding in an SQL statement as a literal".  Can this be fulfilled by `Type#getJavaTypeDescriptor` -> `#toString`
 * `PrimitiveType` - this can likely be completely moved to JavaTypeDescriptor
 * `VersionType` - defines `#seed` and `#next`.  Do not believe these can simply be moved JavaTypeDescriptor.  
 
