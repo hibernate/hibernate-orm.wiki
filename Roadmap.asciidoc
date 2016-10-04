@@ -22,6 +22,7 @@ Feature Versions (a group of changes that support one "feature" - generally woul
 * Expand CDI support
 ** As of 6.0 we already support JPA listeners and JPA AttributeConverters.
 ** What else - Hibernate event listeners?  Services?  Others?
+* Support for ByteBuddy as a "bytecode provider": https://hibernate.atlassian.net/browse/HHH-11152[HHH-11152]
 
 == Released versions
 
