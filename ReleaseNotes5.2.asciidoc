@@ -6,10 +6,10 @@ Release Date:: June 1st, 2016
 Tag:: https://github.com/hibernate/hibernate-orm/releases/tag/5.2.0
 Release Announcement:: http://in.relation.to/2016/06/01/hibernate-orm-520-final-release/
 Migration Guide:: https://github.com/hibernate/hibernate-orm/wiki/Migration-Guide---5.2
-Change Log:: https://hibernate.atlassian.net/projects/HHH/versions/23150/tab/release-report-done[here] or https://hibernate.atlassian.net/browse/HHH-8507?jql=statusCategory%20%3D%20done%20AND%20project%20%3D%2010031%20AND%20fixVersion%20%3D%2023150%20ORDER%20BY%20priority%20DESC%2C%20key%20ASC[here], for those with and without a Hibernate Jira account respectively
+Change Log:: https://hibernate.atlassian.net/projects/HHH/versions/23150/tab/release-report-done[here] or https://hibernate.atlassian.net/browse/HHH-8507?jql=statusCategory%20%3D%20done%20AND%20project%20%3D%2010031%20AND%20fixVersion%20%3D%2023150%20ORDER%20BY%20priority%20DESC%2C%20key%20ASC[here], respectively for those with and without a Hibernate Jira account 
+
 
 == Release Notes
-
 
 Its original https://github.com/hibernate/hibernate-orm/wiki/Roadmap5.2[Road Map] plan was covered very well.  Only the item "Gail's OperationalContext" did not make it into 5.2.  That particular change will be included in 6.x - hopefully 6.0 depending on how Type dependent the OperationalContext work is.
 
