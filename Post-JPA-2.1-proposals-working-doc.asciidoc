@@ -11,7 +11,7 @@ https://java.net/jira/browse/JPA_SPEC-63
 === _Post bootstrap registration of listeners_
 https://java.net/jira/browse/JPA_SPEC-83
 
-=== *Better defined bootstrap "phases"_
+=== _Better defined bootstrap "phases"_
 * https://java.net/jira/browse/JPA_SPEC-70
 * https://java.net/jira/browse/JPA_SPEC-83
 
