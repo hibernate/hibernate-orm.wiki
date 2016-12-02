@@ -1,1 +1,1 @@
-AutoCloseable:: EntityManager, EntityManagerFactory, others?
+AutoCloseable:: https://java.net/jira/browse/JPA_SPEC-77
