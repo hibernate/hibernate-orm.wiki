@@ -1,3 +1,5 @@
+See https://java.net/jira/browse/JPA_SPEC-115?jql=fixVersion%20%3D%202.2%20AND%20project%20%3D%20JPA_SPEC
+
 == Proposals we'd like to champion
 
 Note that italicized titles are things we have already implemented...
