@@ -1,12 +1,17 @@
 == Proposals we'd like to champion
 
-AutoCloseable:: https://java.net/jira/browse/JPA_SPEC-77
+=== AutoCloseable
+https://java.net/jira/browse/JPA_SPEC-77
 
-Java 8's Date/Time:: https://java.net/jira/browse/JPA_SPEC-63
+=== Java 8's Date/Time
+https://java.net/jira/browse/JPA_SPEC-63
 
-Post bootstrap registration of listeners:: https://java.net/jira/browse/JPA_SPEC-83
+=== Post bootstrap registration of listeners
+https://java.net/jira/browse/JPA_SPEC-83
 
-Better defined bootstrap "phases":: https://java.net/jira/browse/JPA_SPEC-83
+=== Better defined bootstrap "phases"
+https://java.net/jira/browse/JPA_SPEC-70
+https://java.net/jira/browse/JPA_SPEC-83
 
 
 == Proposals which seem questionable
