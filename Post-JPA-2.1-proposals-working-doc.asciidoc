@@ -1,0 +1,1 @@
+AutoCloseable::EntityManager, EntityManagerFactory, others?
