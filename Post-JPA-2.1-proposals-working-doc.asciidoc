@@ -1,4 +1,4 @@
-See https://java.net/jira/browse/JPA_SPEC-115?jql=fixVersion%20%3D%202.2%20AND%20project%20%3D%20JPA_SPEC
+See the current https://java.net/jira/browse/JPA_SPEC-115?jql=fixVersion%20%3D%202.2%20AND%20project%20%3D%20JPA_SPEC[JPA_SPEC 2.2] issues (those being considered for 2.1+) in the soon-to-be-flatlined java.net Jira.
 
 == Proposals we'd like to champion
 
