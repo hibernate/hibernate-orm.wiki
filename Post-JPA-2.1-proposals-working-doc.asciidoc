@@ -1,3 +1,5 @@
+== Proposals we'd like to champion
+
 AutoCloseable:: https://java.net/jira/browse/JPA_SPEC-77
 
 New types:: Java 8's Date/Time API
