@@ -10,8 +10,8 @@ https://java.net/jira/browse/JPA_SPEC-63
 https://java.net/jira/browse/JPA_SPEC-83
 
 === Better defined bootstrap "phases"
-https://java.net/jira/browse/JPA_SPEC-70
-https://java.net/jira/browse/JPA_SPEC-83
+* https://java.net/jira/browse/JPA_SPEC-70
+* https://java.net/jira/browse/JPA_SPEC-83
 
 
 == Proposals which seem questionable
