@@ -20,6 +20,10 @@ https://java.net/jira/browse/JPA_SPEC-83
 === _CDI + AttributeConverters_
 https://java.net/jira/browse/JPA_SPEC-109
 
+=== Javadoc changes to API
+Mainly this is in regards to API methods that assume that bytecode enhancement is used (and therefore that the EntityManager is available from the entity).  This includes:
+* All the methods of `PersistenceUnitUtil`
+
 == Proposals which seem questionable
 
 None yet
