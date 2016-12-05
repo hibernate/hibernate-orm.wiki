@@ -2,27 +2,32 @@ See the current https://java.net/jira/browse/JPA_SPEC-115?jql=fixVersion%20%3D%2
 
 == Proposals we'd like to champion
 
-Note that italicized titles are things we have already implemented...
+[NOTE]
+====
+Titles followed by a `(*)` are things we have already implemented...
+====
 
-=== _AutoCloseable_
+=== AutoCloseable (*)
 https://java.net/jira/browse/JPA_SPEC-77
 
-=== _Java 8's Date/Time_
+=== Java 8's Date/Time (*)
 https://java.net/jira/browse/JPA_SPEC-63
 
-=== _Post bootstrap registration of listeners_
+=== Post bootstrap registration of listeners (*)
 https://java.net/jira/browse/JPA_SPEC-83
 
-=== _Better defined bootstrap "phases"_
+=== Better defined bootstrap "phases" (*)
 * https://java.net/jira/browse/JPA_SPEC-70
 * https://java.net/jira/browse/JPA_SPEC-83
 
-=== _CDI + AttributeConverters_
+=== CDI + AttributeConverters (*)
 https://java.net/jira/browse/JPA_SPEC-109
 
 === Javadoc changes to API
 Mainly this is in regards to API methods that assume that bytecode enhancement is used (and therefore that the EntityManager is available from the entity).  This includes:
+
 * All the methods of `PersistenceUnitUtil`
+* others?
 
 == Proposals which seem questionable
 
