@@ -175,46 +175,10 @@ set clobfield = lo_from_bytea( 0, cast( clobfield as bytea ) ),
 
 == Changes in the `@TableGenerator` and `@SequenceGenerator` name scope
 
-In order to be compliant with the JPA specifications, from 5.2.13 the names of identity generators need be considered global, and no longer scoped to the entity in which they are declared.
-This means existing applications might now have a naming conflict which needs to be addressed to upgrade.
-Configuring two generators, even with different types but with the same name will now cause a `java.lang.IllegalArgumentException` to be thrown at boot time.
-
-For example, the following mappings are no longer valid:
-
-[source,java]
-----
-@Entity
-@TableGenerator(name = "ID_GENERATOR", ... )
-public class FirstEntity {
-    ....
-}
-
-@Entity
-@TableGenerator(name = "ID_GENERATOR", ... )
-public class SecondEntity {
-    ....
-}
-----
-
-or
-
-[source,java]
-----
-@Entity
-@TableGenerator(name = "ID_GENERATOR", ... )
-public class FirstEntity {
-    ....
-}
-
-@Entity
-@SequenceGenerator(name="ID_GENERATOR", ... )
-public class SecondEntity {
-    ....
-}
-
-----
-
-to avoid the name collision between the two id generators, the name of one of them needs to be changed.
+[IMPORTANT]
+From 5.2.13 the id generator name scope was considered global but realizing this change may cause troubles for few existing projects (https://hibernate.atlassian.net/browse/HHH-12454[HHH-12454]), starting *from 5.2.17* the scope of the id generators names
+will be considered local by default (which is the pre-5.2.13 behavior) and a new configuration setting `hibernate.jpa.compliance.global_id_generators`
+can be used to enable the JPA compliant global scoping.
 
 
 == Misc
