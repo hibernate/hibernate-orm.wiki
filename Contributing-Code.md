@@ -20,6 +20,8 @@ Create a "topic" branch on which you will work.  The convention is to name the b
 ### Code!
 Do yo thang
 
+_Remember to import in your IDE https://github.com/hibernate/hibernate-ide-codestyles so that you can follow consistent formatting and style conventions with every other contributor._
+
 ### Commit
 Commit the changes.  Be sure to use the JIRA issue key in the commit message.  
 
