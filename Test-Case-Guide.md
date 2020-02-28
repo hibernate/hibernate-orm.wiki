@@ -18,3 +18,12 @@ The Hibernate team maintains a set of "test templates" intended to help develope
 * If you want to use JPA, you should use the JPA templates that were detailed in [this article](http://in.relation.to/2016/01/14/hibernate-jpa-test-case-template/).
 
 _Note: the test templates are generally not a good starting point for problems building the SessionFactory/EntityManager.  In JUnit terms they manage the SessionFactory/EntityManager as set-up and teardown constructs._ 
+
+## Annotations
+
+When using "test templates" you can annotate a  single test or a whole test class with one of the following  annotations:
+
+* FailureExpected - allows to skip a single test or all test of a class, because test failures are expected. The test will acutally run, but not lead to an error report. In fact if a test is marked with `@FailureExpected` and the test actually succeed an error occurs. As a parameters to this annotation a jira key is required.
+* RequiresDialect - tests methods/classes annotated with `@RequiresDialect` will only run if the current Dialect is matching the one specified on as annotation parameter. You can also specify a comment and/or jira key explaining why this test requires a certain dialect
+* RequiresDialectFeature - tests methods/classes annotated with `@RequiresDialectFeature` will only run if the current Dialect offers the specified feature. Examples for this features are `SupportsSequences`, `SupportsExpectedLobUsagePattern` or `SupportsIdentityColumn`s. You can add more feature if you need to. Have a look at `DialectChecks`.
+* SkipForDialect - tests methods/classes annotated with `@SkipForDialect` will not run if  the current Dialect is matching the one specified on as annotation  parameter. You can also specify a comment and/or jira key explaining why  this test has to be skipped for the Dialect.
