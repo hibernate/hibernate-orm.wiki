@@ -1,4 +1,4 @@
-* Unified mapping schema ([HHH-15251](https://hibernate.atlassian.net/browse/HHH-15251)
+* Unified mapping schema ([HHH-15251](https://hibernate.atlassian.net/browse/HHH-15251))
   * New `mapping.xsd` which is based on JPA's `orm.xml` but adds Hibernate extensions based on legacy `hbm.xml` mappings
   * "XML override" (partial XML mappings) support for Hibernate extensions
   * `hbm.xml` now "fully" deprecated
