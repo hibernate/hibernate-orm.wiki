@@ -8,9 +8,9 @@ Hibernate ORM is community driven!  Therefore, the roadmap is extremely fluid an
 
 https://github.com/hibernate/hibernate-orm/wiki/Roadmap7.0[Hibernate 7.x Roadmap]
 
-=== Hibernate ORM 6.x
+=== Hibernate ORM 6.1
 
-https://github.com/hibernate/hibernate-orm/wiki/Roadmap6.0[Hibernate 6.x Roadmap]
+https://github.com/hibernate/hibernate-orm/wiki/Roadmap6.1[Hibernate 6.1 Roadmap]
 
 == Feature Versions
 
@@ -25,6 +25,10 @@ Feature Versions (a group of changes that support one "feature" - generally woul
 * Support for ByteBuddy as a "bytecode provider": https://hibernate.atlassian.net/browse/HHH-11152[HHH-11152]
 
 == Released versions
+
+=== Hibernate ORM 6.0
+
+https://github.com/hibernate/hibernate-orm/wiki/Roadmap6.0[Hibernate 6.0 Roadmap]
 
 === Hibernate ORM 5.2
 
