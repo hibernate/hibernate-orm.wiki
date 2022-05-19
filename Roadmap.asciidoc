@@ -10,7 +10,7 @@ https://github.com/hibernate/hibernate-orm/wiki/Roadmap7.0[Hibernate 7.x Roadmap
 
 === Hibernate ORM 6.1
 
-https://github.com/hibernate/hibernate-orm/wiki/Roadmap6.1[Hibernate 6.1 Roadmap]
+https://github.com/hibernate/hibernate-orm/wiki/Roadmap-6.1[Hibernate 6.1 Roadmap]
 
 == Feature Versions
 
