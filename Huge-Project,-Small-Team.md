@@ -19,7 +19,7 @@ While we do not explicitly support OSGi, we do also follow [OSGi version naming]
 
 For Hibernate, this all implies the following versioning semantics:
 
-* `{major}` indicates a "significant" change.  The implications range from changes to external contracts to removal of deprecated stuff to new features.  They will have some form of limited backwards compatibility.
+* `{major}` indicates a "significant" change.  The implications range from changes to external contracts to removal of deprecated stuff to new features.  New major versions will be backwards incompatible to some degree.
 * `{minor}` indicates new feature(s) which are not disruptive to applications in terms of backwards compatibility - for sure at the API level; we strive to maintain compatibility at the SPI (integration) level, though sometimes these do change when absolutely necessary.  
 * `{micro}` indicates a bug fix release and includes only, oddly enough, bug fixes
 * `{qualifier}` denotes the status of a release as "stable" versus "in development":
