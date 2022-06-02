@@ -33,7 +33,7 @@ For the `{qualifier}` terms, these were chosen for sortability.  OSGi defines no
 
 ## Exceptions
 
-The are cases which are exceptions to this version-based focus of support.
+There are cases which are exceptions to this version-based focus of support.
 
 Starting with 6.0, I have started to more formally publish these.  See e.g.:
 
