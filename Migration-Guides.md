@@ -1,6 +1,7 @@
 Consolidated list for Hibernate ORM Migration Guides.
 
-* [6.3](https://github.com/hibernate/hibernate-orm/blob/main/migration-guide.adoc)
+* [6.4](https://github.com/hibernate/hibernate-orm/blob/main/migration-guide.adoc)
+* [6.3](https://github.com/hibernate/hibernate-orm/blob/6.3/migration-guide.adoc)
 * [6.2](https://github.com/hibernate/hibernate-orm/blob/6.2/migration-guide.adoc)
 * [6.1](https://github.com/hibernate/hibernate-orm/blob/6.1/migration-guide.adoc)
 * [6.0](https://github.com/hibernate/hibernate-orm/blob/6.0/migration-guide.adoc)
