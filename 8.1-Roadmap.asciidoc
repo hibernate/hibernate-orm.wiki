@@ -1,5 +1,8 @@
 :toc:
 
+Back to the https://github.com/hibernate/hibernate-orm/wiki/Roadmap[main roadmap page]
+
+
 ## Java Time Preservation Guarantees
 
 Guarantee exact preservation of mapped Java Time values.  We will not be able to make this guarantee for all Java Time types on all database/driver combinations, so make this a setting.  For 8.1 have this be opt-in, but the expectation is to make this opt-out for 9.0.
@@ -9,7 +12,3 @@ Guarantee exact preservation of mapped Java Time values.  We will not be able to
 
 Ensure temporal values have consistent precision whether loaded from the database or cache.
 
-
-## Main Roadmap Page 
-
-Back to the https://github.com/hibernate/hibernate-orm/wiki/Roadmap[main roadmap page]
