@@ -1,6 +1,6 @@
 A page to collect proposals, todos and follow-up work in regards to the ongoing (long-term) [jandex-binding](https://hibernate.atlassian.net/projects/HHH/versions/20850) work.
 
-> [!INFO]
+> [!NOTE]
 > This work has largely become https://github.com/hibernate/hibernate-models/
 
 
