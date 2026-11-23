@@ -1,8 +1,7 @@
 ## Further Information
 
 * See the [Road Map](https://github.com/hibernate/hibernate-orm/wiki/Roadmap)
-* See the [Migration Guides](https://github.com/hibernate/hibernate-orm/wiki/Migration-Guides)
-* See the [Release Notes](https://github.com/hibernate/hibernate-orm/wiki/Release-Notes)
+* See the [website](https://hibernate.org)
 
 ## Contributing
 
