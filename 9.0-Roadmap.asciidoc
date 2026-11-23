@@ -2,11 +2,6 @@
 
 Back to the https://github.com/hibernate/hibernate-orm/wiki/Roadmap[main roadmap page]
 
-## Drop hbm.xml support
-
-Drop support for `hbm.xml` format.  The `mapping.xsd` format is mature now for those needing XML mapping.
-
-
 ## Redesign Boot Model
 
 Redesign the `org.hibernate.mapping` package used to describe the domain model during bootstrap.
@@ -15,6 +10,15 @@ Redesign the `org.hibernate.mapping` package used to describe the domain model d
 ## Redesign Bootstrap Process
 
 Build around well-defined entry points and a centralized pipeline.  Drop legacy `MetadataSources`, `MetadataBuilder`, etc.
+
+## Drop hbm.xml support
+
+Drop support for `hbm.xml` format.  The `mapping.xsd` format is mature now for those needing XML mapping.
+
+
+## Drop hibernate-envers
+
+Drop `hibernate-envers` in favor of new `hibernate-core`-based history mappings.
 
 
 ## Other stuff
