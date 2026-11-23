@@ -6,27 +6,27 @@ https://github.com/hibernate/hibernate-orm/wiki/Roadmap[Main Road Map page]
 
 ## Jakarta Persistence 4.0
 
-8.0 will be based on Jakarta Persistence 4.0.
+Based on Jakarta Persistence 4.0.
 
 
 ## Jakarta Data 1.1
 
-8.0 will be based on Jakarta Data 1.1, which is the companion to Jakarta Persistence 4.0.
+Based on Jakarta Data 1.1, which is the companion to Jakarta Persistence 4.0.
 
 
 ## Graph-based Flushing
 
-8.0 will introduce graph-based flush coordination that plans insert, update, delete, and collection work using the mapped relational constraints of the domain model instead of relying on operation ordering heuristics.
+Introduce graph-based flush coordination that plans insert, update, delete, and collection work using the mapped relational constraints of the domain model instead of relying on operation ordering heuristics.
 
 
 ## Flush-Time Bidirectionality Management
 
-8.0 will introduce option to manage bidirectional associations in the managed object graph during flush preparation.  This is not bytecode based, and the legacy bytecode enhanced bidirectional association management will be removed.
+Introduce option to manage bidirectional associations in the managed object graph during flush preparation.  This is not bytecode based, and the legacy bytecode enhanced bidirectional association management will be removed.
 
 
 ## Improvements to ProcedureCall / StoredProcedureQuery
 
-1. Fix long-standing bug in interpreting multiple result set mappings: apply sequentially to each result rather than as a composite.
+1. Apply multiple result set mappings sequentially to each result rather than as a composite.
 2. Improvements for Output casting
 
 
