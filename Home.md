@@ -1,6 +1,6 @@
 ## Further Information
 
-* See the [Road Map](https://github.com/hibernate/hibernate-orm/wiki/Roadmap)
+* See the [rodmap](https://github.com/hibernate/hibernate-orm/wiki/Roadmap)
 * See the [website](https://hibernate.org)
 
 ## Contributing
