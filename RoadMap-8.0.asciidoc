@@ -1,1 +1,58 @@
-Hibernate 8.0 Roadmap
+# Hibernate 8.0 Roadmap
+
+[Main Road Map page](https://github.com/hibernate/hibernate-orm/wiki/Roadmap)
+
+## Jakarta Persistence 4.0
+
+8.0 will be based on Jakarta Persistence 4.0.
+
+
+## Jakarta Data 1.1
+
+8.0 will be based on Jakarta Data 1.1, which is the companion to Jakarta Persistence 4.0.
+
+
+## Graph-based Flushing
+
+8.0 will introduce graph-based flush coordination that plans insert, update, delete, and collection work using the mapped relational constraints of the domain model instead of relying on operation ordering heuristics.
+
+
+## Flush-Time Bidirectionality Management
+
+8.0 will introduce option to manage bidirectional associations in the managed object graph during flush preparation.  This is not bytecode based, and the legacy bytecode enhanced bidirectional association management will be removed.
+
+
+## Improvements to ProcedureCall / StoredProcedureQuery
+
+* Fix long-standing bug in interpreting multiple result set mappings: apply sequentially to each result rather than as a composite.
+* Improvements for Output casting
+
+
+## Module-level Annotations
+
+Jakarta Persistence requires this in a few cases.  Support in those cases, plus others.
+
+
+## Client Enhancement
+
+Improvement to the legacy "extended" enhancement following a well-defined specification.
+
+
+## Final Persistence Fields
+
+Reflective mutation of final fields is deprecated starting with JDK 26 and will be denied in a future JDK version.
+In preparation for this, offer -
+
+1. Removal of `final` via the bytecode processing, when used
+2. Otherwise, allow validation checks during bootstrap
+
+
+## Support for Interceptor from CDI
+
+Allow configured global or Session-scoped `Interceptor` instances to be resolved via CDI.
+
+
+## Explicit Extension Contracts
+
+Introduce `@SPI` annotation for explicitly annotating extension / integration contracts.  Will supplement the `.spi` package details and 
+supply metadata about expected / intended uses.
