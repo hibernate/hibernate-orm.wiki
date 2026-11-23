@@ -1,8 +1,6 @@
 # Hibernate 8.0 Roadmap
-
-https://github.com/hibernate/hibernate-orm/wiki/Roadmap[Main Road Map page]
-
 :toc:
+
 
 ## Jakarta Persistence 4.0
 
@@ -58,3 +56,7 @@ Allow configured global or Session-scoped `Interceptor` instances to be resolved
 
 Introduce `@SPI` annotation for explicitly annotating extension / integration contracts.  Will supplement the `.spi` package details and 
 supply metadata about expected / intended uses.
+
+## Main Road Map Page 
+
+Back to the https://github.com/hibernate/hibernate-orm/wiki/Roadmap[main Road Map page]
