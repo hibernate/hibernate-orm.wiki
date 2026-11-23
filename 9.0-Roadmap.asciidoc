@@ -18,3 +18,8 @@ Build around well-defined entry points and a centralized pipeline.  Drop legacy 
 ## Other stuff
 
 * https://github.com/hibernate/hibernate-orm/wiki/Bootstrap-considerations
+
+
+## Main Roadmap Page 
+
+Back to the https://github.com/hibernate/hibernate-orm/wiki/Roadmap[main roadmap page]
