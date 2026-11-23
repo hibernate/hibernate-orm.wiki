@@ -26,8 +26,8 @@ https://github.com/hibernate/hibernate-orm/wiki/Roadmap[Main Road Map page]
 
 ## Improvements to ProcedureCall / StoredProcedureQuery
 
-* Fix long-standing bug in interpreting multiple result set mappings: apply sequentially to each result rather than as a composite.
-* Improvements for Output casting
+1. Fix long-standing bug in interpreting multiple result set mappings: apply sequentially to each result rather than as a composite.
+2. Improvements for Output casting
 
 
 ## Module-level Annotations
