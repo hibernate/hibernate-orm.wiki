@@ -5,6 +5,8 @@ Hibernate is community driven!  Therefore, the roadmap is extremely fluid and ev
 == Planned versions
 
 * https://github.com/hibernate/hibernate-orm/wiki/8.0-Roadmap[8.0 roadmap]
+* https://github.com/hibernate/hibernate-orm/wiki/8.1-Roadmap[8.1 roadmap]
+* https://github.com/hibernate/hibernate-orm/wiki/9.0-Roadmap[9.0 roadmap]
 
 == Past versions
 
