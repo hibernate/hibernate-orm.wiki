@@ -1,5 +1,15 @@
 :toc:
 
-## Stuff
+## Drop hbm.xml support
 
-things
+Drop support for `hbm.xml` format.  The `mapping.xsd` format is mature now for those needing XML mapping.
+
+
+## Redesign Boot Model
+
+Redesign the `org.hibernate.mapping` package used to describe the domain model during bootstrap.
+
+
+## Redesign Bootstrap Process
+
+Build around well-defined entry points and a centralized pipeline.  Drop legacy `MetadataSources`, `MetadataBuilder`, etc.
