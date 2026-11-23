@@ -1,4 +1,3 @@
-# Planned Work
 :toc:
 
 ## Java Time Preservation Guarantees
