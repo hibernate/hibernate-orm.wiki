@@ -1,9 +1,6 @@
 # Planned Work
 :toc:
 
-Work planned as part of 8.0
-
-
 ## Jakarta Persistence 4.0
 
 Based on Jakarta Persistence 4.0.
