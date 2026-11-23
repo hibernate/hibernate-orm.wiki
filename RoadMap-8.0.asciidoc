@@ -1,7 +1,8 @@
 # Hibernate 8.0 Roadmap
-:toc:
 
-[Main Road Map page](https://github.com/hibernate/hibernate-orm/wiki/Roadmap)
+https://github.com/hibernate/hibernate-orm/wiki/Roadmap[Main Road Map page]
+
+:toc:
 
 ## Jakarta Persistence 4.0
 
