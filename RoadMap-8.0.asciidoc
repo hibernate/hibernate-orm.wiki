@@ -1,4 +1,5 @@
 # Hibernate 8.0 Roadmap
+:toc:
 
 [Main Road Map page](https://github.com/hibernate/hibernate-orm/wiki/Roadmap)
 
