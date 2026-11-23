@@ -10,6 +10,11 @@ Drop support for `hbm.xml` format.  The `mapping.xsd` format is mature now for t
 Redesign the `org.hibernate.mapping` package used to describe the domain model during bootstrap.
 
 
+## Other stuff
+
+* https://github.com/hibernate/hibernate-orm/wiki/Bootstrap-considerations
+
+
 ## Redesign Bootstrap Process
 
 Build around well-defined entry points and a centralized pipeline.  Drop legacy `MetadataSources`, `MetadataBuilder`, etc.
