@@ -1,5 +1,7 @@
 :toc:
 
+Back to the https://github.com/hibernate/hibernate-orm/wiki/Roadmap[main roadmap page]
+
 ## Jakarta Persistence 4.0
 
 Based on Jakarta Persistence 4.0.
@@ -55,6 +57,4 @@ Allow configured global or Session-scoped `Interceptor` instances to be resolved
 Introduce `@SPI` annotation for explicitly annotating extension / integration contracts.  Will supplement the `.spi` package details and 
 supply metadata about expected / intended uses.
 
-## Main Roadmap Page 
 
-Back to the https://github.com/hibernate/hibernate-orm/wiki/Roadmap[main roadmap page]
